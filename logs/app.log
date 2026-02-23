@@ -1,0 +1,1325 @@
+2025-10-20 22:16:16,257 | INFO | app_logger | INFO: This is an info log
+2025-10-20 22:16:16,257 | WARNING | app_logger | WARNING: This is a warning log
+2025-10-20 22:16:16,257 | ERROR | app_logger | ERROR: This is an error log
+2025-10-20 22:18:24,060 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'pranavimahesh04@gmail.com', 'password': 'Pranavi@1'}
+2025-10-20 22:18:26,118 | INFO | app_logger | Login attempt for email: pranavimahesh04@gmail.com, IP: 127.0.0.1
+2025-10-20 22:18:26,460 | WARNING | app_logger | Failed login attempt for email: pranavimahesh04@gmail.com, IP: 127.0.0.1
+2025-10-20 22:18:26,460 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-20 22:18:34,070 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'pranavimahesh04@gmail.com', 'password': 'Pranavi@123'}
+2025-10-20 22:18:34,070 | INFO | app_logger | Login attempt for email: pranavimahesh04@gmail.com, IP: 127.0.0.1
+2025-10-20 22:18:34,256 | WARNING | app_logger | Failed login attempt for email: pranavimahesh04@gmail.com, IP: 127.0.0.1
+2025-10-20 22:18:34,257 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-20 22:18:55,619 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-20 22:18:55,622 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-20 22:19:15,421 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-20 22:19:15,440 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 47bfec4f-d54c-43db-a65a-d18401980a00
+2025-10-20 22:19:15,440 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-20 22:21:39,203 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '47bfec4f-d54c-43db-a65a-d18401980a00', 'new_password': 'Raksha@123'}
+2025-10-20 22:21:41,234 | WARNING | app_logger | Invalid password reset token used: 47bfec4f-d54c-43db-a65a-d18401980a00
+2025-10-20 22:21:41,383 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 400 BAD REQUEST
+2025-10-20 22:25:32,745 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-20 22:25:34,826 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 026ce80a-d5ed-41f0-943f-624239a2e562
+2025-10-20 22:25:34,826 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-20 22:26:18,011 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': 'token=026ce80a-d5ed-41f0-943f-624239a2e562', 'new_password': 'Raksha@123'}
+2025-10-20 22:26:18,013 | WARNING | app_logger | Invalid password reset token used: token=026ce80a-d5ed-41f0-943f-624239a2e562
+2025-10-20 22:26:18,015 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 400 BAD REQUEST
+2025-10-20 22:27:14,370 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '026ce80a-d5ed-41f0-943f-624239a2e562', 'new_password': 'Raksha@123'}
+2025-10-20 22:27:14,582 | INFO | app_logger | Password reset successfully for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-20 22:27:15,980 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-20 22:27:34,202 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:27:34,202 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-20 22:27:34,417 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-20 22:27:34,417 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-20 22:28:00,251 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:28:00,251 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-20 22:28:00,280 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:28:00,283 | INFO | app_logger | Fetching all users
+2025-10-20 22:28:00,299 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-20 22:28:17,718 | INFO | app_logger | [REQUEST] GET /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:28:17,718 | INFO | app_logger | Fetching user by id: d75b203c-952d-4b6b-8b76-e8f944fd94c8
+2025-10-20 22:28:17,732 | INFO | app_logger | [RESPONSE] GET /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 Status: 200 OK
+2025-10-20 22:29:49,619 | INFO | app_logger | [REQUEST] DELETE /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:29:49,625 | INFO | app_logger | Deleting user_id: d75b203c-952d-4b6b-8b76-e8f944fd94c8
+2025-10-20 22:29:49,643 | INFO | app_logger | User deleted successfully: user_id d75b203c-952d-4b6b-8b76-e8f944fd94c8
+2025-10-20 22:29:49,643 | INFO | app_logger | [RESPONSE] DELETE /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 Status: 200 OK
+2025-10-20 22:29:55,120 | INFO | app_logger | [REQUEST] GET /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-20 22:29:55,126 | INFO | app_logger | Fetching user by id: d75b203c-952d-4b6b-8b76-e8f944fd94c8
+2025-10-20 22:29:55,132 | WARNING | app_logger | User not found: user_id d75b203c-952d-4b6b-8b76-e8f944fd94c8
+2025-10-20 22:29:55,134 | INFO | app_logger | [RESPONSE] GET /users/d75b203c-952d-4b6b-8b76-e8f944fd94c8 Status: 200 OK
+2025-10-21 11:32:13,747 | INFO | app_logger | [RESPONSE] POST /users/login Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 11:34:13,748 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 11:34:15,796 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 11:34:17,849 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 11:34:17,849 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 11:36:16,862 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 11:36:16,862 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 11:36:16,900 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 11:36:16,933 | INFO | app_logger | Fetching all users
+2025-10-21 11:36:16,941 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 11:37:18,217 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:37:18,225 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 7c0f43ee-5100-4f87-aceb-f9065cfc985f
+2025-10-21 11:37:18,225 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 11:38:49,123 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:38:49,131 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 16f2d14e-5010-45e3-9456-3c210f30d246
+2025-10-21 11:38:49,132 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 11:39:02,947 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:39:02,955 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 9b1417d3-6e86-4e57-a914-53fe5ee5134a
+2025-10-21 11:39:02,957 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 11:39:07,547 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:39:07,552 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 11:39:23,778 | INFO | app_logger | [REQUEST] GET /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:39:23,780 | INFO | app_logger | [RESPONSE] GET /users/forgot-password Status: 401 UNAUTHORIZED
+2025-10-21 11:40:20,994 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 11:40:20,999 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 12:34:24,073 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 12:34:24,079 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 12:43:09,488 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 12:43:09,620 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: c93e04b6-53c4-470b-897d-520d7c18fa64
+2025-10-21 12:43:09,622 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 12:51:36,435 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 12:51:38,496 | ERROR | app_logger | Failed to send reset email to rakshithaam03@gmail.com: MAIL_DEFAULT_SENDER not configured
+2025-10-21 12:51:38,496 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 500 INTERNAL SERVER ERROR
+2025-10-21 12:55:25,779 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 12:55:27,882 | ERROR | app_logger | Failed to send reset email to rakshithaam03@gmail.com: MAIL_DEFAULT_SENDER not configured
+2025-10-21 12:55:27,885 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 500 INTERNAL SERVER ERROR
+2025-10-21 13:07:06,893 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:07:08,942 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 13:10:20,114 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:10:22,155 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 13:11:34,831 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:11:34,847 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: dc5d4040-a0f8-47c1-9bcb-34ee59f688c5
+2025-10-21 13:11:34,847 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:17:10,513 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': 'dc5d4040-a0f8-47c1-9bcb-34ee59f688c5', 'new_password': 'Rakshitha@123'}
+2025-10-21 13:17:10,529 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: f81500c6-c417-44ab-ba27-bae627a9c291
+2025-10-21 13:17:10,529 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:17:57,218 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'new_password': 'Rakshitha@123'}
+2025-10-21 13:17:59,249 | INFO | app_logger | [RESPONSE] POST /users/login Status: 400 BAD REQUEST
+2025-10-21 13:18:08,887 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Rakshitha@123'}
+2025-10-21 13:18:08,887 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:18:09,092 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:18:09,092 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-21 13:18:53,559 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:18:53,575 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:18:53,575 | WARNING | app_logger | Rate limit exceeded for IP: 127.0.0.1
+2025-10-21 13:18:53,575 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-21 13:19:07,404 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:19:07,404 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:19:07,602 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 13:19:07,603 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 13:25:30,622 | INFO | app_logger | [REQUEST] POST /users/forget-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:25:30,622 | INFO | app_logger | [RESPONSE] POST /users/forget-password Status: 405 METHOD NOT ALLOWED
+2025-10-21 13:26:11,241 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:26:11,246 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: 47ff950c-0100-4c91-8b8d-10f13c8715cf
+2025-10-21 13:26:11,246 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:27:59,677 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '47ff950c-0100-4c91-8b8d-10f13c8715cf', 'new_password': 'Rakshitha@123'}
+2025-10-21 13:28:01,883 | INFO | app_logger | Password reset successfully for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 13:28:01,900 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-21 13:28:25,370 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Rakshitha@123'}
+2025-10-21 13:28:25,372 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:28:25,566 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:28:25,566 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-21 13:28:57,570 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:28:57,572 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:28:57,755 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 13:28:57,756 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 13:32:29,825 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:32:29,840 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: b43fda6b-1da4-4472-aeab-002db046ffb4
+2025-10-21 13:32:29,840 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:34:40,857 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': 'b43fda6b-1da4-4472-aeab-002db046ffb4', 'new_password': 'Abcd@123'}
+2025-10-21 13:34:41,049 | INFO | app_logger | Password reset successfully for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 13:34:41,050 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-21 13:34:58,832 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Abcd@123'}
+2025-10-21 13:34:58,832 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:34:59,022 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:34:59,022 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-21 13:45:09,951 | INFO | app_logger | [REQUEST] POST /users/forget-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:45:09,966 | INFO | app_logger | [RESPONSE] POST /users/forget-password Status: 405 METHOD NOT ALLOWED
+2025-10-21 13:45:17,085 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:45:17,090 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com, token: ecc8e7e9-3da5-474b-8a4e-4f593dbf9be1
+2025-10-21 13:45:17,090 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:47:13,389 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': 'ecc8e7e9-3da5-474b-8a4e-4f593dbf9be1', 'new_password': 'Abcd@123'}
+2025-10-21 13:47:13,572 | INFO | app_logger | Password reset successfully for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 13:47:13,572 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-21 13:48:10,562 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Abcd@123'}
+2025-10-21 13:48:12,619 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:48:12,840 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 13:48:12,840 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 13:48:26,463 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'raksha@123'}
+2025-10-21 13:48:26,465 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:48:26,659 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:48:26,660 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-21 13:48:28,278 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'raksha@123'}
+2025-10-21 13:48:28,278 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-21 13:53:36,794 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:53:36,815 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-21 13:53:36,818 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:57:04,106 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 13:57:04,122 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-21 13:57:04,122 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 13:58:36,092 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '57a3719d-b765-4633-b3a9-8c2421bc4fc7', 'new_password': 'Raksha@123'}
+2025-10-21 13:58:36,298 | INFO | app_logger | Password reset successfully for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 13:58:36,299 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-21 13:58:55,553 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:58:57,607 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 13:58:57,843 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 13:58:57,843 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 13:59:27,630 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:59:27,630 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-21 13:59:27,648 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:59:27,650 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-21 13:59:27,651 | WARNING | app_logger | User creation failed validation: Email already exists
+2025-10-21 13:59:27,651 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-21 13:59:36,663 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:59:36,664 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 13:59:36,673 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 13:59:36,681 | INFO | app_logger | Fetching all users
+2025-10-21 13:59:36,688 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 14:20:56,024 | INFO | app_logger | [REQUEST] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Mr.', 'status': 'Active'}
+2025-10-21 14:20:56,024 | INFO | app_logger | [RESPONSE] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 Status: 401 UNAUTHORIZED
+2025-10-21 14:21:39,834 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 14:21:39,849 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 14:21:40,077 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 14:21:40,092 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 14:23:27,940 | INFO | app_logger | [REQUEST] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Mr.', 'status': 'Active'}
+2025-10-21 14:23:27,940 | INFO | app_logger | Updating user_id: 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:23:27,958 | WARNING | app_logger | Update failed validation for user_id 436d688f-4aaa-4e6c-825d-4e84ed1563b9: Invalid gender. Allowed: ['Male', 'Female', 'Other', 'Prefer not to say']
+2025-10-21 14:23:27,959 | INFO | app_logger | [RESPONSE] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 Status: 400 BAD REQUEST
+2025-10-21 14:23:39,493 | INFO | app_logger | [REQUEST] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'Male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Mr.', 'status': 'Active'}
+2025-10-21 14:23:39,496 | INFO | app_logger | Updating user_id: 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:23:39,523 | INFO | app_logger | User updated successfully: user_id 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:23:39,525 | INFO | app_logger | [RESPONSE] PUT /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 Status: 200 OK
+2025-10-21 14:24:21,105 | INFO | app_logger | [REQUEST] DELETE /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'Male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Mr.', 'status': 'Active'}
+2025-10-21 14:24:21,105 | INFO | app_logger | Deleting user_id: 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:24:21,127 | INFO | app_logger | User deleted successfully: user_id 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:24:21,127 | INFO | app_logger | [RESPONSE] DELETE /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 Status: 200 OK
+2025-10-21 14:24:28,606 | INFO | app_logger | [REQUEST] GET /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'Male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Mr.', 'status': 'Active'}
+2025-10-21 14:24:28,606 | INFO | app_logger | Fetching user by id: 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:24:28,622 | WARNING | app_logger | User not found: user_id 436d688f-4aaa-4e6c-825d-4e84ed1563b9
+2025-10-21 14:24:28,622 | INFO | app_logger | [RESPONSE] GET /users/436d688f-4aaa-4e6c-825d-4e84ed1563b9 Status: 200 OK
+2025-10-21 14:29:19,903 | INFO | app_logger | [RESPONSE] GET /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:29:51,262 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:29:53,323 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:31:05,341 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:32:39,474 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:34:05,151 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:36:16,858 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:38:38,310 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:43:20,497 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:43:42,543 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-21 14:48:09,669 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-21 14:48:09,691 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-21 14:48:39,684 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-21 14:48:39,823 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-21 14:51:18,933 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'sss@gmail.com', 'first_name': 's', 'gender': 'male', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-003', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-21 14:51:20,984 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 400 BAD REQUEST
+2025-10-21 14:52:27,888 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'user_id': '5d55ad3b-9ad0-4e24-9e9c-fe2a60add394'}
+2025-10-21 14:52:27,911 | INFO | app_logger | User logged out: user_id 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 14:52:27,912 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-21 14:52:41,230 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'user_id': '5d55ad3b-9ad0-4e24-9e9c-fe2a60add394'}
+2025-10-21 14:52:41,230 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 14:52:41,246 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'user_id': '5d55ad3b-9ad0-4e24-9e9c-fe2a60add394'}
+2025-10-21 14:52:41,246 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-21 15:55:11,284 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@'}
+2025-10-21 15:55:11,284 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-21 15:55:11,300 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@'}
+2025-10-21 15:55:11,300 | INFO | app_logger | Attempting to create user with email: rakshitha@example.com
+2025-10-21 15:55:11,315 | WARNING | app_logger | User creation failed validation: Password must be at least 8 characters long
+2025-10-21 15:55:11,317 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-21 15:55:19,933 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@aaaaa'}
+2025-10-21 15:55:19,933 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-21 15:55:19,949 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@aaaaa'}
+2025-10-21 15:55:19,956 | INFO | app_logger | Attempting to create user with email: rakshitha@example.com
+2025-10-21 15:55:19,960 | WARNING | app_logger | User creation failed validation: Password must contain at least one number
+2025-10-21 15:55:19,961 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-21 15:55:32,477 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Acti', 'password': 'Aaaa@123'}
+2025-10-21 15:55:32,478 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-21 15:55:32,481 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Acti', 'password': 'Aaaa@123'}
+2025-10-21 15:55:32,487 | INFO | app_logger | Attempting to create user with email: rakshitha@example.com
+2025-10-21 15:55:32,488 | WARNING | app_logger | User creation failed validation: Invalid status. Allowed: ['Active', 'Inactive', 'Interview Scheduled', 'Onboarding', 'KYC Pending', 'Under Review', 'Terminated']
+2025-10-21 15:55:32,489 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-21 15:55:58,936 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@123'}
+2025-10-21 15:55:58,936 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-21 15:55:58,955 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'aaa', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'role-001', 'status': 'Active', 'password': 'Aaaa@123'}
+2025-10-21 15:55:58,959 | INFO | app_logger | Attempting to create user with email: rakshitha@example.com
+2025-10-21 15:55:59,167 | INFO | app_logger | User created successfully: user_id 6751b4f4-7b76-43dc-afe3-b670fc66e789, email rakshitha@example.com
+2025-10-21 15:55:59,167 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-21 15:56:46,154 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 15:56:46,154 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 15:56:46,355 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 15:56:46,358 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 16:44:59,996 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 16:45:00,011 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 16:45:00,310 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 16:45:00,310 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 16:45:08,198 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-21 16:45:08,200 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 16:45:08,383 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 16:45:08,384 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-21 16:45:09,862 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-21 16:45:09,863 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-21 16:45:12,887 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-21 16:45:12,887 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-21 16:45:54,820 | INFO | app_logger | [REQUEST] POST /users/login/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 16:45:54,820 | INFO | app_logger | [RESPONSE] POST /users/login/forgot-password Status: 404 NOT FOUND
+2025-10-21 16:46:04,687 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 16:46:04,724 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-21 16:46:04,727 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 16:46:11,635 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 16:46:11,643 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-21 16:46:11,644 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 16:46:13,290 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 16:46:13,290 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-21 16:46:13,290 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-21 16:46:14,716 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-21 16:46:14,716 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-21 16:52:14,061 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 16:52:14,061 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 16:52:14,279 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 16:52:14,279 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 16:53:49,199 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-21 16:53:50,857 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-21 17:01:09,748 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:01:09,749 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:01:09,765 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:01:09,790 | INFO | app_logger | Fetching all users
+2025-10-21 17:01:09,804 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:02:04,408 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:04,409 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:02:04,423 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:04,431 | INFO | app_logger | Fetching all users
+2025-10-21 17:02:04,439 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:02:05,297 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:05,301 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:02:05,309 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:05,318 | INFO | app_logger | Fetching all users
+2025-10-21 17:02:05,321 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:02:06,013 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:06,840 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:02:06,877 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:02:06,892 | INFO | app_logger | Fetching all users
+2025-10-21 17:02:06,899 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:06:14,201 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:06:14,203 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:06:14,220 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:06:14,270 | INFO | app_logger | Fetching all users
+2025-10-21 17:06:15,815 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:12:58,013 | INFO | app_logger | [REQUEST] GET /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:12:58,016 | INFO | app_logger | [RESPONSE] GET /users/login Status: 401 UNAUTHORIZED
+2025-10-21 17:13:06,118 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:08,166 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 17:13:08,440 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 17:13:08,450 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 17:13:33,037 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:33,039 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:13:33,055 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:33,060 | INFO | app_logger | Fetching all users
+2025-10-21 17:13:33,067 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:13:33,984 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:33,988 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:13:33,994 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:34,001 | INFO | app_logger | Fetching all users
+2025-10-21 17:13:34,004 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:13:34,765 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:34,767 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:13:34,777 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:34,780 | INFO | app_logger | Fetching all users
+2025-10-21 17:13:34,785 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:13:35,564 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:35,566 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:13:35,573 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:13:35,579 | INFO | app_logger | Fetching all users
+2025-10-21 17:13:35,582 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:14:02,685 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:14:02,687 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:14:02,701 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:14:02,711 | INFO | app_logger | Fetching all users
+2025-10-21 17:14:02,715 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:14:03,495 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:14:03,496 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:14:03,507 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:14:03,512 | INFO | app_logger | Fetching all users
+2025-10-21 17:14:03,518 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:15:12,977 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:15:12,979 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:15:12,995 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:15:12,997 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-21 17:15:25,654 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:15:25,656 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-21 17:15:25,844 | INFO | app_logger | Successful login for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394, IP: 127.0.0.1
+2025-10-21 17:15:25,847 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-21 17:17:41,988 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:17:41,989 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:17:42,005 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:17:42,006 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-21 17:18:05,366 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEwNDcxMjUsIm5iZiI6MTc2MTA0NzEyNSwiZXhwIjoxNzYxNjUxOTI1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjVkNTVhZDNiLTlhZDAtNGUyNC05ZTljLWZlMmE2MGFkZDM5NCJ9.DZ_Kz7_HTeQpdqxYk9OeYCQZtyqGm-zYF9PcALQ6Kpo'}
+2025-10-21 17:18:05,375 | INFO | app_logger | Refresh token issued for user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-21 17:18:05,375 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-21 17:19:03,256 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEwNDcxMjUsIm5iZiI6MTc2MTA0NzEyNSwiZXhwIjoxNzYxNjUxOTI1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjVkNTVhZDNiLTlhZDAtNGUyNC05ZTljLWZlMmE2MGFkZDM5NCJ9.DZ_Kz7_HTeQpdqxYk9OeYCQZtyqGm-zYF9PcALQ6Kpo'}
+2025-10-21 17:19:03,259 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:19:03,272 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEwNDcxMjUsIm5iZiI6MTc2MTA0NzEyNSwiZXhwIjoxNzYxNjUxOTI1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjVkNTVhZDNiLTlhZDAtNGUyNC05ZTljLWZlMmE2MGFkZDM5NCJ9.DZ_Kz7_HTeQpdqxYk9OeYCQZtyqGm-zYF9PcALQ6Kpo'}
+2025-10-21 17:19:03,282 | INFO | app_logger | Fetching all users
+2025-10-21 17:19:03,290 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-21 17:29:13,253 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:29:13,255 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-21 17:29:13,265 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-21 17:29:13,268 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-22 11:29:31,231 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Raghav', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'raghav@example.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raghav@123'}
+2025-10-22 11:29:32,857 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:29:32,918 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Raghav', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'raghav@example.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raghav@123'}
+2025-10-22 11:29:32,924 | INFO | app_logger | Attempting to create user with email: raghav@example.com
+2025-10-22 11:29:33,191 | INFO | app_logger | User created successfully: user_id 69a0e42b-0fe9-4c53-9efb-636c1a98e204, email raghav@example.com
+2025-10-22 11:29:33,195 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-22 11:30:25,117 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:30:25,120 | INFO | app_logger | Login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 11:30:25,318 | INFO | app_logger | Successful login for user_id: 69a0e42b-0fe9-4c53-9efb-636c1a98e204, IP: 127.0.0.1
+2025-10-22 11:30:25,322 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 11:30:41,121 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:30:41,125 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:30:41,134 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:30:41,136 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-22 11:30:53,779 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:30:53,781 | INFO | app_logger | Login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 11:30:53,962 | INFO | app_logger | Successful login for user_id: 69a0e42b-0fe9-4c53-9efb-636c1a98e204, IP: 127.0.0.1
+2025-10-22 11:30:53,969 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 11:31:19,426 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:31:19,430 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:31:19,441 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:31:19,446 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-22 11:31:47,712 | INFO | app_logger | [REQUEST] GET /users/69a0e42b-0fe9-4c53-9efb-636c1a98e204 IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:31:47,717 | INFO | app_logger | Fetching user by id: 69a0e42b-0fe9-4c53-9efb-636c1a98e204
+2025-10-22 11:31:47,725 | INFO | app_logger | [RESPONSE] GET /users/69a0e42b-0fe9-4c53-9efb-636c1a98e204 Status: 200 OK
+2025-10-22 11:32:05,161 | INFO | app_logger | [REQUEST] GET /users/6751b4f4-7b76-43dc-afe3-b670fc66e789 IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:32:05,163 | INFO | app_logger | [RESPONSE] GET /users/6751b4f4-7b76-43dc-afe3-b670fc66e789 Status: 403 FORBIDDEN
+2025-10-22 11:34:12,944 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 11:34:12,945 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:34:12,952 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha@example.com', 'phone': '9876543210', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 11:34:12,969 | INFO | app_logger | Attempting to create user with email: rakshitha@example.com
+2025-10-22 11:34:12,975 | WARNING | app_logger | User creation failed validation: Email already exists
+2025-10-22 11:34:12,977 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 11:34:20,966 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha123@example.com', 'phone': '9876543210', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 11:34:20,968 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:34:20,984 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshitha123@example.com', 'phone': '9876543210', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 11:34:20,989 | INFO | app_logger | Attempting to create user with email: rakshitha123@example.com
+2025-10-22 11:34:21,229 | INFO | app_logger | User created successfully: user_id 856d305d-37f3-4ce6-a8be-292de474c66e, email rakshitha123@example.com
+2025-10-22 11:34:21,230 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-22 11:34:51,143 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshitha123@example.com', 'password': 'Raksha@123'}
+2025-10-22 11:34:51,145 | INFO | app_logger | Login attempt for email: rakshitha123@example.com, IP: 127.0.0.1
+2025-10-22 11:34:51,342 | INFO | app_logger | Successful login for user_id: 856d305d-37f3-4ce6-a8be-292de474c66e, IP: 127.0.0.1
+2025-10-22 11:34:51,346 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 11:35:19,401 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshitha123@example.com', 'password': 'Raksha@123'}
+2025-10-22 11:35:19,402 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:35:19,414 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshitha123@example.com', 'password': 'Raksha@123'}
+2025-10-22 11:35:19,419 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-22 11:40:29,025 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rrr', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rrr@example.com', 'phone': '9876543210', 'role_id': 'admin-002', 'status': 'Active', 'password': 'Rrrr@123'}
+2025-10-22 11:40:29,027 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:40:29,053 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rrr', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rrr@example.com', 'phone': '9876543210', 'role_id': 'admin-002', 'status': 'Active', 'password': 'Rrrr@123'}
+2025-10-22 11:40:29,057 | INFO | app_logger | Attempting to create user with email: rrr@example.com
+2025-10-22 11:40:29,317 | INFO | app_logger | User created successfully: user_id 671d0b12-1fbd-4156-b351-d165ab3dc517, email rrr@example.com
+2025-10-22 11:40:29,320 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-22 11:40:49,187 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 11:40:49,189 | INFO | app_logger | Login attempt for email: rrr@example.com, IP: 127.0.0.1
+2025-10-22 11:40:49,375 | INFO | app_logger | Successful login for user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517, IP: 127.0.0.1
+2025-10-22 11:40:49,376 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 11:41:18,178 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 11:41:18,179 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:41:18,187 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 11:41:18,189 | INFO | app_logger | Fetching all users
+2025-10-22 11:41:18,198 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-22 11:42:17,212 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raksha@123'}
+2025-10-22 11:42:17,214 | INFO | app_logger | Login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 11:42:17,411 | WARNING | app_logger | Failed login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 11:42:17,415 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 11:42:25,630 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:42:25,632 | INFO | app_logger | Login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 11:42:25,831 | INFO | app_logger | Successful login for user_id: 69a0e42b-0fe9-4c53-9efb-636c1a98e204, IP: 127.0.0.1
+2025-10-22 11:42:25,832 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 11:42:51,984 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:42:51,987 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 11:42:51,996 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 11:42:52,003 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-22 12:01:22,014 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rarr@123'}
+2025-10-22 12:01:22,015 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:01:22,026 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rarr@123'}
+2025-10-22 12:01:22,029 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-22 12:01:49,282 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rarr@123'}
+2025-10-22 12:01:49,286 | INFO | app_logger | Login attempt for email: rrr@example.com, IP: 127.0.0.1
+2025-10-22 12:01:49,476 | WARNING | app_logger | Failed login attempt for email: rrr@example.com, IP: 127.0.0.1
+2025-10-22 12:01:49,478 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:01:58,969 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:01:58,972 | INFO | app_logger | Login attempt for email: rrr@example.com, IP: 127.0.0.1
+2025-10-22 12:01:59,152 | INFO | app_logger | Successful login for user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517, IP: 127.0.0.1
+2025-10-22 12:01:59,156 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:02:19,910 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:02:19,912 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:02:19,926 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:02:19,931 | INFO | app_logger | Fetching all users
+2025-10-22 12:02:19,937 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-22 12:03:31,961 | INFO | app_logger | [REQUEST] PUT /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rakshithaam@gmail.com', 'first_name': 'raksha', 'gender': 'Female', 'id': '5d55ad3b-9ad0-4e24-9e9c-fe2a60add394', 'last_name': 'Patel', 'middle_name': 'Ss', 'phone': '9876543210', 'role_id': 'role-001', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-22 12:03:31,966 | INFO | app_logger | Updating user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:03:31,996 | INFO | app_logger | User updated successfully: user_id 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:03:31,997 | INFO | app_logger | [RESPONSE] PUT /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 Status: 200 OK
+2025-10-22 12:04:17,347 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:04:17,349 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 12:04:17,353 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 12:04:17,354 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:05:11,894 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 12:05:11,896 | INFO | app_logger | Login attempt for email: raghav@example.com, IP: 127.0.0.1
+2025-10-22 12:05:12,098 | INFO | app_logger | Successful login for user_id: 69a0e42b-0fe9-4c53-9efb-636c1a98e204, IP: 127.0.0.1
+2025-10-22 12:05:12,099 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:06:37,763 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 12:06:37,764 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:06:37,778 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'raghav@example.com', 'password': 'Raghav@123'}
+2025-10-22 12:06:37,780 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-22 12:08:14,476 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:08:14,480 | INFO | app_logger | Login attempt for email: rrr@example.com, IP: 127.0.0.1
+2025-10-22 12:08:14,663 | INFO | app_logger | Successful login for user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517, IP: 127.0.0.1
+2025-10-22 12:08:14,664 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:09:56,864 | INFO | app_logger | [REQUEST] DELETE /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:09:56,867 | INFO | app_logger | Deleting user_id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:09:56,884 | INFO | app_logger | User deleted successfully: user_id 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:09:56,887 | INFO | app_logger | [RESPONSE] DELETE /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 Status: 200 OK
+2025-10-22 12:10:02,471 | INFO | app_logger | [REQUEST] GET /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 IP: 127.0.0.1 Body: {'email': 'rrr@example.com', 'password': 'Rrrr@123'}
+2025-10-22 12:10:02,475 | INFO | app_logger | Fetching user by id: 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:10:02,478 | WARNING | app_logger | User not found: user_id 5d55ad3b-9ad0-4e24-9e9c-fe2a60add394
+2025-10-22 12:10:02,480 | INFO | app_logger | [RESPONSE] GET /users/5d55ad3b-9ad0-4e24-9e9c-fe2a60add394 Status: 200 OK
+2025-10-22 12:13:22,733 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha3'}
+2025-10-22 12:13:22,736 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:13:22,750 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha3'}
+2025-10-22 12:13:22,758 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-22 12:13:22,762 | WARNING | app_logger | User creation failed validation: Phone number must be exactly 10 digits
+2025-10-22 12:13:22,764 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:13:31,874 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha3'}
+2025-10-22 12:13:31,875 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:13:31,894 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha3'}
+2025-10-22 12:13:31,899 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-22 12:13:31,902 | WARNING | app_logger | User creation failed validation: Password must be at least 8 characters long
+2025-10-22 12:13:31,903 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:14:56,716 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Femal', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:14:56,718 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:14:56,730 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Femal', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:14:56,735 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-22 12:14:56,739 | WARNING | app_logger | User creation failed validation: Invalid gender. Allowed: ['Male', 'Female', 'Other', 'Prefer not to say']
+2025-10-22 12:14:56,739 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:15:25,399 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:15:25,402 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:15:25,412 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 's', 'last_name': 'am', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '2003-01-24', 'email': 'rakshithaam03@gmail.com', 'phone': '6362291139', 'role_id': 'admin-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:15:25,415 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-22 12:15:25,613 | INFO | app_logger | User created successfully: user_id 6f617641-3ea4-47d6-9c99-37d37de9c344, email rakshithaam03@gmail.com
+2025-10-22 12:15:25,614 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-22 12:15:55,168 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:15:55,170 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 12:15:55,363 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-22 12:15:55,635 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:16:24,437 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:16:24,439 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:16:24,454 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:16:24,457 | INFO | app_logger | Fetching all users
+2025-10-22 12:16:24,460 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-22 12:17:49,295 | INFO | app_logger | [REQUEST] DELETE /users/70734cd5-403f-425b-a483-88364d8fc46a IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:17:49,298 | INFO | app_logger | Deleting user_id: 70734cd5-403f-425b-a483-88364d8fc46a
+2025-10-22 12:17:49,311 | INFO | app_logger | User deleted successfully: user_id 70734cd5-403f-425b-a483-88364d8fc46a
+2025-10-22 12:17:49,314 | INFO | app_logger | [RESPONSE] DELETE /users/70734cd5-403f-425b-a483-88364d8fc46a Status: 200 OK
+2025-10-22 12:19:30,831 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-001', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-22 12:19:30,834 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:19:30,843 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'role-001', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-22 12:19:30,848 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:19:30,852 | WARNING | app_logger | User creation failed validation: Password is required
+2025-10-22 12:19:30,853 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:23:25,180 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:25,181 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:23:25,194 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:25,198 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:23:25,201 | WARNING | app_logger | User creation failed validation: Password is required
+2025-10-22 12:23:25,203 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:23:34,920 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:34,922 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:23:34,945 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:34,948 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:23:34,952 | WARNING | app_logger | User creation failed validation: Password is required
+2025-10-22 12:23:34,954 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:23:57,140 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:57,142 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:23:57,154 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:23:57,160 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:23:57,163 | WARNING | app_logger | User creation failed validation: Password is required
+2025-10-22 12:23:57,165 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:24:26,094 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:24:26,095 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:24:26,106 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'Password': 'Chitra@123'}
+2025-10-22 12:24:26,110 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:24:26,116 | WARNING | app_logger | User creation failed validation: Password is required
+2025-10-22 12:24:26,117 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-22 12:25:13,050 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-22 12:25:13,051 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:25:13,061 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-001', 'salutation': 'Ms.', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-22 12:25:13,066 | INFO | app_logger | [RESPONSE] POST /users/ Status: 429 TOO MANY REQUESTS
+2025-10-22 12:27:41,889 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:27:41,891 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:27:41,903 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:27:41,917 | INFO | app_logger | [RESPONSE] POST /users/ Status: 429 TOO MANY REQUESTS
+2025-10-22 12:30:52,014 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:30:52,018 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:30:52,038 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-22 12:30:52,041 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-22 12:30:52,239 | INFO | app_logger | User created successfully: user_id 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, email chitragangadhara2002@gmail.com
+2025-10-22 12:30:52,239 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-22 12:31:25,200 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:31:25,204 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:31:25,386 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-22 12:31:25,386 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:31:50,209 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:31:50,210 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-22 12:31:50,223 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:31:50,223 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-22 12:32:29,159 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:32:29,162 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-22 12:32:29,170 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-22 12:32:29,308 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:32:29,308 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-22 12:32:29,308 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-22 12:33:11,568 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com'}
+2025-10-22 12:33:11,576 | INFO | app_logger | Password reset link sent for email: chitragangadhara2002@gmail.com
+2025-10-22 12:33:11,576 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-22 12:35:24,256 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'token': 'b1d2882a-a598-4be8-954d-0c4563ba7655', 'new_password': 'chitra@123'}
+2025-10-22 12:35:24,259 | INFO | app_logger | Password reset link sent for email: chitragangadhara2002@gmail.com
+2025-10-22 12:35:24,259 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-22 12:35:42,067 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'token': 'b1d2882a-a598-4be8-954d-0c4563ba7655', 'new_password': 'chitra@123'}
+2025-10-22 12:35:42,072 | WARNING | app_logger | Password reset validation failed for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-22 12:35:42,073 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 400 BAD REQUEST
+2025-10-22 12:35:50,714 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'token': 'b1d2882a-a598-4be8-954d-0c4563ba7655', 'new_password': 'Chitra@123'}
+2025-10-22 12:35:50,911 | INFO | app_logger | Password reset successfully for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-22 12:35:50,911 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-22 12:36:09,020 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-22 12:36:09,022 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:36:09,205 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-22 12:36:09,207 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 12:37:23,606 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 12:37:23,609 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:37:23,791 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:37:23,792 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:37:59,801 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'eee'}
+2025-10-22 12:37:59,805 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:37:59,988 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:37:59,988 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:38:00,997 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'eee'}
+2025-10-22 12:38:00,999 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:01,186 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:01,186 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:38:01,957 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'eee'}
+2025-10-22 12:38:01,958 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:02,134 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:02,134 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:38:02,861 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'eee'}
+2025-10-22 12:38:02,864 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:03,786 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 12:38:03,786 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-22 12:38:04,755 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'eee'}
+2025-10-22 12:38:04,758 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-22 12:38:25,793 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmailcom', 'password': 'eee'}
+2025-10-22 12:38:25,799 | WARNING | app_logger | Forgot password attempt for non-existent email: chitragangadhara2002@gmailcom
+2025-10-22 12:38:25,799 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 404 NOT FOUND
+2025-10-22 12:38:59,073 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-22 12:38:59,075 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 429 TOO MANY REQUESTS
+2025-10-22 15:03:42,114 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-22 15:03:43,686 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 404 NOT FOUND
+2025-10-22 15:04:40,485 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-22 15:04:40,490 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 15:05:26,227 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:05:26,228 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 15:09:43,661 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:09:43,661 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 15:09:45,422 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-22 15:09:45,422 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 15:12:38,577 | INFO | app_logger | [REQUEST] POST /users/manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:12:38,581 | INFO | app_logger | [RESPONSE] POST /users/manual/deactivate-users Status: 404 NOT FOUND
+2025-10-22 15:13:50,811 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:13:50,824 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-22 15:17:13,824 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:19:17,388 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:19:17,392 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-22 15:24:49,378 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:24:49,381 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 15:25:55,700 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjU5ODUsIm5iZiI6MTc2MTEyNTk4NSwiZXhwIjoxNzYxNzMwNzg1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.gaEjFyTJaANxKf8DWse82O0tvMnYd08mnbOuIPPYCPs'}
+2025-10-22 15:25:55,704 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 400 BAD REQUEST
+2025-10-22 15:26:45,071 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:26:45,073 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 15:26:45,261 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-22 15:26:45,261 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 15:27:44,830 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:47:23,044 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 15:47:23,047 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 15:48:37,630 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjcwMDUsIm5iZiI6MTc2MTEyNzAwNSwiZXhwIjoxNzYxNzMxODA1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.k-oBbOsyRpZZIoboxav0RY5Av2NHXqaMeNwoFcRv044'}
+2025-10-22 15:48:37,653 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-22 15:48:37,656 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-22 15:49:25,170 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjcwMDUsIm5iZiI6MTc2MTEyNzAwNSwiZXhwIjoxNzYxNzMxODA1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.k-oBbOsyRpZZIoboxav0RY5Av2NHXqaMeNwoFcRv044'}
+2025-10-22 16:05:12,168 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjcwMDUsIm5iZiI6MTc2MTEyNzAwNSwiZXhwIjoxNzYxNzMxODA1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.k-oBbOsyRpZZIoboxav0RY5Av2NHXqaMeNwoFcRv044'}
+2025-10-22 16:05:12,170 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 16:06:08,875 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjgzMTcsIm5iZiI6MTc2MTEyODMxNywiZXhwIjoxNzYxNzMzMTE3LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.HlLK5IIstU3El6Ixdy8A_0rqFNWiUz-m0Fxv2lnWsZ0'}
+2025-10-22 16:06:08,894 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-22 16:06:08,894 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-22 16:07:12,666 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMjgzMTcsIm5iZiI6MTc2MTEyODMxNywiZXhwIjoxNzYxNzMzMTE3LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.HlLK5IIstU3El6Ixdy8A_0rqFNWiUz-m0Fxv2lnWsZ0'}
+2025-10-22 16:07:12,679 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-22 16:13:25,397 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-22 16:13:25,400 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 16:13:25,672 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-22 16:13:26,921 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 16:19:39,801 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-22 16:19:39,802 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-22 16:19:40,024 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-22 16:19:40,026 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 16:20:47,518 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-22 16:20:47,522 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 403 FORBIDDEN
+2025-10-22 16:21:15,938 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:21:15,941 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-22 16:21:16,140 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-22 16:21:16,141 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-22 16:26:12,980 | INFO | app_logger | [REQUEST] POST /manual/send-reports IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:26:12,982 | INFO | app_logger | [RESPONSE] POST /manual/send-reports Status: 404 NOT FOUND
+2025-10-22 16:26:49,897 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:26:49,926 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-22 16:30:21,073 | INFO | app_logger | [REQUEST] POST /manual/send-password-reminders IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:31:27,073 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:31:27,087 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-22 16:32:18,403 | INFO | app_logger | [REQUEST] POST /manual/send-password-reminders IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:46:12,598 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-22 16:46:12,603 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-22 16:47:39,380 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMzAyNzYsIm5iZiI6MTc2MTEzMDI3NiwiZXhwIjoxNzYxNzM1MDc2LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.MfK6KVfrdar3ntybpyrAANBxkIeW7KiWtkDB23N0VWo'}
+2025-10-22 16:47:39,406 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-22 16:47:39,407 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-22 16:48:25,069 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMzAyNzYsIm5iZiI6MTc2MTEzMDI3NiwiZXhwIjoxNzYxNzM1MDc2LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.MfK6KVfrdar3ntybpyrAANBxkIeW7KiWtkDB23N0VWo'}
+2025-10-22 16:48:25,072 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-23 09:59:03,803 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-23 09:59:03,803 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 401 UNAUTHORIZED
+2025-10-23 10:01:16,079 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExMzE4NTksIm5iZiI6MTc2MTEzMTg1OSwiZXhwIjoxNzYxNzM2NjU5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.n_B5KXCoH_TZuW4P2Iy9aNqJeBLmNAN4DqGBO-wsZ-M'}
+2025-10-23 10:01:17,723 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 10:01:17,723 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 10:02:49,525 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: None
+2025-10-23 10:02:49,525 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-23 10:07:14,734 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: None
+2025-10-23 10:07:14,752 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-23 10:07:16,481 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: None
+2025-10-23 10:07:16,481 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 415 UNSUPPORTED MEDIA TYPE
+2025-10-23 10:24:24,493 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-23 10:24:24,493 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 401 UNAUTHORIZED
+2025-10-23 10:25:28,699 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: None
+2025-10-23 10:25:28,701 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 400 BAD REQUEST
+2025-10-23 10:25:52,294 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTM4NzcsIm5iZiI6MTc2MTE5Mzg3NywiZXhwIjoxNzYxNzk4Njc3LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9._8jGagNRUG8KpnudJaG5d42BzS62tpMZlu7xKy3sIYI'}
+2025-10-23 10:25:52,319 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 10:25:52,319 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 10:26:55,718 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-23 10:26:55,760 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-23 10:28:16,231 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:28:16,233 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 10:28:18,044 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 10:28:18,044 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 10:29:26,683 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:29:26,686 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-23 10:29:26,694 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:29:26,704 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-23 10:29:26,709 | WARNING | app_logger | User creation failed validation: Email already exists
+2025-10-23 10:29:26,710 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-23 10:29:32,882 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:29:32,884 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 10:29:32,897 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:29:32,900 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 10:30:00,047 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:30:00,047 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 10:30:00,047 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 10:42:00,904 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-23 10:42:00,905 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 401 UNAUTHORIZED
+2025-10-23 10:43:45,644 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTU0OTgsIm5iZiI6MTc2MTE5NTQ5OCwiZXhwIjoxNzYxODAwMjk4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjhiODBhY2ZiLTNlNTktNDhiNi1iYWFjLWYxZjhmOWQxYmNhNSJ9.qMvIwLlByyR0FaahxujNL7gNYTqRtFSivsUEEru-GxU'}
+2025-10-23 10:43:45,650 | INFO | app_logger | Refresh token issued for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 10:43:45,651 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 10:44:33,069 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-23 10:44:33,074 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-23 10:56:19,772 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:56:19,775 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 10:56:20,148 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 10:56:21,612 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 10:57:47,914 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:57:47,915 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 10:57:47,933 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:57:47,936 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 10:57:58,452 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:57:58,455 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 10:57:58,463 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 10:57:58,649 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:57:58,661 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 10:57:58,667 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 10:58:16,972 | INFO | app_logger | [REQUEST] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:58:16,975 | INFO | app_logger | [RESPONSE] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 403 FORBIDDEN
+2025-10-23 10:58:29,241 | INFO | app_logger | [REQUEST] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 10:58:29,246 | INFO | app_logger | [RESPONSE] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 403 FORBIDDEN
+2025-10-23 11:00:13,119 | INFO | app_logger | [REQUEST] PUT /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'first_name': 'chitra', 'middle_name': 'Ss', 'last_name': 'kkkk', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'phone': '9876543210', 'role_id': 'user-011', 'status': 'Active'}
+2025-10-23 11:00:13,123 | INFO | app_logger | Updating user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 11:00:13,153 | INFO | app_logger | User updated successfully: user_id 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 11:00:13,155 | INFO | app_logger | [RESPONSE] PUT /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 11:01:13,219 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'first_name': 'chitra', 'middle_name': 'Ss', 'last_name': 'kkkk', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'phone': '9876543210', 'role_id': 'user-011', 'status': 'Active'}
+2025-10-23 11:01:13,224 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 403 FORBIDDEN
+2025-10-23 11:02:06,619 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 11:02:06,625 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 11:02:06,892 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-23 11:02:08,172 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 11:03:07,677 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 11:03:07,681 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 11:03:07,696 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 11:03:07,707 | INFO | app_logger | Fetching all users
+2025-10-23 11:03:07,712 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 11:06:54,045 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com'}
+2025-10-23 11:06:54,055 | INFO | app_logger | Password reset link sent for email: chitragangadhara2002@gmail.com
+2025-10-23 11:06:54,057 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-23 11:08:58,365 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'token': '7bce6e07-1589-4ace-83bd-8988e96565b9', 'new_password': 'Chitra@345'}
+2025-10-23 11:08:58,647 | INFO | app_logger | Password reset successfully for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 11:08:58,651 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-23 11:09:27,969 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 11:09:27,972 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 11:09:28,224 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 11:09:28,225 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 11:09:38,848 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:09:38,857 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 11:09:39,190 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 11:09:39,191 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 11:09:56,212 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:09:56,214 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 11:09:56,232 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:09:56,236 | INFO | app_logger | Fetching all users
+2025-10-23 11:09:56,242 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 11:10:52,530 | INFO | app_logger | [REQUEST] DELETE /users/7e9fb2f1-711c-4f45-9e25-bbe9737e009f IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:10:52,540 | INFO | app_logger | Deleting user_id: 7e9fb2f1-711c-4f45-9e25-bbe9737e009f
+2025-10-23 11:10:52,561 | INFO | app_logger | User deleted successfully: user_id 7e9fb2f1-711c-4f45-9e25-bbe9737e009f
+2025-10-23 11:10:52,577 | INFO | app_logger | [RESPONSE] DELETE /users/7e9fb2f1-711c-4f45-9e25-bbe9737e009f Status: 200 OK
+2025-10-23 11:10:58,752 | INFO | app_logger | [REQUEST] GET /users/7e9fb2f1-711c-4f45-9e25-bbe9737e009f IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:10:58,771 | INFO | app_logger | Fetching user by id: 7e9fb2f1-711c-4f45-9e25-bbe9737e009f
+2025-10-23 11:10:58,775 | WARNING | app_logger | User not found: user_id 7e9fb2f1-711c-4f45-9e25-bbe9737e009f
+2025-10-23 11:10:58,777 | INFO | app_logger | [RESPONSE] GET /users/7e9fb2f1-711c-4f45-9e25-bbe9737e009f Status: 200 OK
+2025-10-23 11:11:22,595 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:11:22,602 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-23 11:11:48,541 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:11:48,551 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-23 11:12:30,273 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:12:30,280 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-23 11:13:23,829 | INFO | app_logger | [REQUEST] POST /manual/send-reports IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:13:23,834 | INFO | app_logger | [RESPONSE] POST /manual/send-reports Status: 404 NOT FOUND
+2025-10-23 11:14:03,452 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 11:14:03,494 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-23 12:18:56,424 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 12:18:56,480 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 401 UNAUTHORIZED
+2025-10-23 12:19:29,051 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:19:29,263 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 12:19:29,265 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 12:20:19,259 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:20:19,268 | INFO | app_logger | User logged out: user_id 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 12:20:19,268 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-23 12:20:29,032 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:20:29,135 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:20:29,152 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:20:29,188 | INFO | app_logger | Fetching all users
+2025-10-23 12:20:29,198 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 12:37:07,120 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:37:07,124 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:37:07,153 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjExOTc1MjgsIm5iZiI6MTc2MTE5NzUyOCwiZXhwIjoxNzYxODAyMzI4LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.zRoPWlwKXw5qTkev6CH9-2taCey2it_zG9auGPWDK0A'}
+2025-10-23 12:37:07,161 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-23 12:37:54,563 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:37:54,744 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 12:37:54,744 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 12:38:31,265 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:38:31,265 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:38:31,296 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:38:31,317 | INFO | app_logger | Fetching all users
+2025-10-23 12:38:31,332 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 12:38:43,888 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:38:43,896 | INFO | app_logger | User logged out: user_id 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 12:38:43,909 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-23 12:38:53,436 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:38:53,439 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:38:53,459 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:38:53,470 | INFO | app_logger | Fetching all users
+2025-10-23 12:38:53,474 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 12:39:23,836 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:39:23,844 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:39:23,870 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:39:23,879 | INFO | app_logger | Fetching all users
+2025-10-23 12:39:23,943 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 12:39:48,855 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:39:48,921 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-23 12:40:00,361 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:40:00,376 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:40:00,406 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDIxNjksIm5iZiI6MTc2MTIwMjE2OSwiZXhwIjoxNzYxODA2OTY5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.uANAFlO9NJRhMzFcnCsP28ephfcAWBmXq8DfhExrK8g'}
+2025-10-23 12:40:00,411 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-23 12:40:36,232 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:40:36,247 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 12:40:36,750 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 12:40:36,752 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 12:41:16,336 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:41:16,338 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:41:16,351 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:41:16,351 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 12:41:20,081 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:41:20,081 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:41:20,104 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:41:20,104 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 12:41:56,844 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:41:56,844 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 12:41:56,856 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 12:42:05,989 | INFO | app_logger | [REQUEST] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 12:42:05,989 | INFO | app_logger | [RESPONSE] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 403 FORBIDDEN
+2025-10-23 12:43:02,851 | INFO | app_logger | [REQUEST] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 12:43:02,866 | INFO | app_logger | [RESPONSE] DELETE /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 403 FORBIDDEN
+2025-10-23 12:43:18,717 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 12:43:18,882 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 12:43:19,285 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-23 12:43:19,294 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 12:44:21,294 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 12:44:21,296 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:44:21,312 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 12:44:21,318 | INFO | app_logger | Fetching all users
+2025-10-23 12:44:21,325 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 12:45:13,490 | INFO | app_logger | [REQUEST] PUT /users/671d0b12-1fbd-4156-b351-d165ab3dc517 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'admin-002', 'salutation': 'Mrs', 'status': 'Active'}
+2025-10-23 12:45:13,490 | INFO | app_logger | Updating user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:45:13,499 | WARNING | app_logger | Update failed validation for user_id 671d0b12-1fbd-4156-b351-d165ab3dc517: Invalid salutation. Allowed: ['Mr.', 'Ms.', 'Mrs.', 'Dr.', 'Prof.']
+2025-10-23 12:45:13,505 | INFO | app_logger | [RESPONSE] PUT /users/671d0b12-1fbd-4156-b351-d165ab3dc517 Status: 400 BAD REQUEST
+2025-10-23 12:45:45,667 | INFO | app_logger | [REQUEST] PUT /users/671d0b12-1fbd-4156-b351-d165ab3dc517 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:45:45,675 | INFO | app_logger | Updating user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:45:45,715 | INFO | app_logger | User updated successfully: user_id 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:45:45,730 | INFO | app_logger | [RESPONSE] PUT /users/671d0b12-1fbd-4156-b351-d165ab3dc517 Status: 200 OK
+2025-10-23 12:45:54,661 | INFO | app_logger | [REQUEST] DELETE /users/671d0b12-1fbd-4156-b351-d165ab3dc517 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:45:54,674 | INFO | app_logger | Deleting user_id: 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:45:54,732 | INFO | app_logger | User deleted successfully: user_id 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:45:54,733 | INFO | app_logger | [RESPONSE] DELETE /users/671d0b12-1fbd-4156-b351-d165ab3dc517 Status: 200 OK
+2025-10-23 12:46:00,730 | INFO | app_logger | [REQUEST] GET /users/671d0b12-1fbd-4156-b351-d165ab3dc517 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:46:00,740 | INFO | app_logger | Fetching user by id: 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:46:00,745 | WARNING | app_logger | User not found: user_id 671d0b12-1fbd-4156-b351-d165ab3dc517
+2025-10-23 12:46:00,748 | INFO | app_logger | [RESPONSE] GET /users/671d0b12-1fbd-4156-b351-d165ab3dc517 Status: 200 OK
+2025-10-23 12:46:20,534 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:46:20,550 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-23 12:46:31,997 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:46:32,017 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-23 12:46:32,239 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:46:32,293 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-23 12:47:13,197 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:47:13,317 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-23 12:47:26,950 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:47:26,991 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-23 12:47:27,093 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:47:27,139 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-23 12:48:53,278 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:48:53,295 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-23 12:51:43,119 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:51:43,135 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-23 12:51:52,185 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:51:52,185 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-23 12:52:10,176 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:52:10,176 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 12:52:10,210 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-20', 'email': 'rrr123@example.com', 'first_name': 'Rrr', 'gender': 'Female', 'id': '671d0b12-1fbd-4156-b351-d165ab3dc517', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': 'user-002', 'salutation': 'Mrs.', 'status': 'Active'}
+2025-10-23 12:52:10,213 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-23 14:19:33,052 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Varsha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-10-20', 'email': 'varshavenugopal37@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Varsha@123'}
+2025-10-23 14:19:33,060 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-23 14:19:33,236 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Varsha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-10-20', 'email': 'varshavenugopal37@gmail.com', 'phone': '9876543210', 'role_id': 'user-001', 'status': 'Active', 'password': 'Varsha@123'}
+2025-10-23 14:19:33,302 | INFO | app_logger | Attempting to create user with email: varshavenugopal37@gmail.com
+2025-10-23 14:19:34,219 | INFO | app_logger | User created successfully: user_id c4013a97-dfd5-47ca-a9e8-099d684afb59, email varshavenugopal37@gmail.com
+2025-10-23 14:19:34,227 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-23 14:20:18,300 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:20:18,313 | INFO | app_logger | Login attempt for email: varshavenugopal37@gmail.com, IP: 127.0.0.1
+2025-10-23 14:20:18,698 | INFO | app_logger | Successful login for user_id: c4013a97-dfd5-47ca-a9e8-099d684afb59, IP: 127.0.0.1
+2025-10-23 14:20:18,710 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 14:20:48,872 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:20:48,872 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 14:20:48,927 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:20:49,057 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 14:21:07,633 | INFO | app_logger | [REQUEST] GET /users/c4013a97-dfd5-47ca-a9e8-099d684afb59 IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:21:07,647 | INFO | app_logger | Fetching user by id: c4013a97-dfd5-47ca-a9e8-099d684afb59
+2025-10-23 14:21:07,666 | INFO | app_logger | [RESPONSE] GET /users/c4013a97-dfd5-47ca-a9e8-099d684afb59 Status: 200 OK
+2025-10-23 14:21:30,361 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com'}
+2025-10-23 14:21:30,400 | INFO | app_logger | Password reset link sent for email: varshavenugopal37@gmail.com
+2025-10-23 14:21:30,408 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-23 14:25:17,077 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'token': 'f5df7a30-9002-4b63-8723-376e53a2d9b6', 'new_password': 'Varsha@345'}
+2025-10-23 14:25:17,732 | INFO | app_logger | Password reset successfully for user_id: c4013a97-dfd5-47ca-a9e8-099d684afb59
+2025-10-23 14:25:17,735 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-23 14:25:37,622 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@345'}
+2025-10-23 14:25:37,630 | INFO | app_logger | Login attempt for email: varshavenugopal37@gmail.com, IP: 127.0.0.1
+2025-10-23 14:25:38,134 | INFO | app_logger | Successful login for user_id: c4013a97-dfd5-47ca-a9e8-099d684afb59, IP: 127.0.0.1
+2025-10-23 14:25:38,135 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 14:25:45,535 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:25:45,576 | INFO | app_logger | Login attempt for email: varshavenugopal37@gmail.com, IP: 127.0.0.1
+2025-10-23 14:25:45,980 | WARNING | app_logger | Failed login attempt for email: varshavenugopal37@gmail.com, IP: 127.0.0.1
+2025-10-23 14:25:45,988 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 14:26:37,963 | INFO | app_logger | [REQUEST] POST /users/logout IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:26:37,966 | INFO | app_logger | [RESPONSE] POST /users/logout Status: 200 OK
+2025-10-23 14:26:46,804 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:26:46,807 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 14:26:46,816 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'varshavenugopal37@gmail.com', 'password': 'Varsha@123'}
+2025-10-23 14:26:46,820 | INFO | app_logger | [RESPONSE] GET /users/ Status: 401 UNAUTHORIZED
+2025-10-23 14:27:14,428 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:27:14,430 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-23 14:27:14,469 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:27:14,495 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-23 14:27:14,513 | WARNING | app_logger | User creation failed validation: Email already exists
+2025-10-23 14:27:14,545 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-23 14:27:21,616 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:27:21,630 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 14:27:22,178 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-23 14:27:22,192 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 14:27:49,300 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:27:49,300 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 14:27:49,335 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:27:49,342 | INFO | app_logger | Fetching all users
+2025-10-23 14:27:49,354 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 14:28:07,329 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 14:28:07,338 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-23 17:58:20,324 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:58:20,340 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-23 17:58:21,559 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:58:21,561 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-23 17:58:22,550 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:58:22,550 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 401 UNAUTHORIZED
+2025-10-23 17:59:10,484 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEyMDM1OTksIm5iZiI6MTc2MTIwMzU5OSwiZXhwIjoxNzYxODA4Mzk5LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6IjZmNjE3NjQxLTNlYTQtNDdkNi05Yzk5LTM3ZDM3ZGU5YzM0NCJ9.0RMxiBoIXAgORS3I3jZzrXHWdLT_1byMv2so439ilrI'}
+2025-10-23 17:59:10,621 | INFO | app_logger | Refresh token issued for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 17:59:10,622 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-23 17:59:43,124 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:43,143 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:43,401 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:43,534 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 17:59:45,165 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:45,165 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:45,481 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:45,481 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 17:59:46,476 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:46,491 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:46,796 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:46,796 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 17:59:47,445 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:47,445 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:47,750 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:47,750 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 17:59:48,613 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:48,617 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:48,893 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 17:59:48,893 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 17:59:49,560 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@12'}
+2025-10-23 17:59:49,575 | INFO | app_logger | [RESPONSE] POST /users/login Status: 429 TOO MANY REQUESTS
+2025-10-23 18:12:07,527 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-23 18:12:07,538 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 18:12:07,977 | WARNING | app_logger | Failed login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 18:12:07,988 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-23 18:12:14,422 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 18:12:14,428 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 18:12:14,834 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 18:12:14,838 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 18:12:32,179 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 18:12:32,189 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-23 18:12:32,624 | INFO | app_logger | Successful login for user_id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5, IP: 127.0.0.1
+2025-10-23 18:12:32,628 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 18:12:44,959 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 18:12:44,971 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 18:12:45,062 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 18:12:45,078 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-23 18:13:24,551 | INFO | app_logger | [REQUEST] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@345'}
+2025-10-23 18:13:24,570 | INFO | app_logger | Fetching user by id: 8b80acfb-3e59-48b6-baac-f1f8f9d1bca5
+2025-10-23 18:13:24,583 | INFO | app_logger | [RESPONSE] GET /users/8b80acfb-3e59-48b6-baac-f1f8f9d1bca5 Status: 200 OK
+2025-10-23 18:13:46,579 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 18:13:46,588 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 18:13:46,999 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-23 18:13:47,004 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 18:14:05,941 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 18:14:05,944 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-23 18:14:05,990 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-23 18:14:06,025 | INFO | app_logger | Fetching all users
+2025-10-23 18:14:06,041 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-23 18:16:07,649 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-23 18:16:07,700 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-23 18:16:07,705 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-23 18:17:11,969 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '95545ced-995c-43f7-bf36-d8a0c2d75b28', 'new_password': 'Raksha@'}
+2025-10-23 18:17:11,976 | WARNING | app_logger | Password reset validation failed for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 18:17:11,977 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 400 BAD REQUEST
+2025-10-23 18:17:17,849 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '95545ced-995c-43f7-bf36-d8a0c2d75b28', 'new_password': 'Raksha@sssss'}
+2025-10-23 18:17:17,882 | WARNING | app_logger | Password reset validation failed for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 18:17:17,889 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 400 BAD REQUEST
+2025-10-23 18:17:30,304 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '95545ced-995c-43f7-bf36-d8a0c2d75b28', 'new_password': 'Raksha@345'}
+2025-10-23 18:17:30,779 | INFO | app_logger | Password reset successfully for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344
+2025-10-23 18:17:30,781 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-23 18:17:45,750 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-23 18:17:45,758 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-23 18:17:46,167 | INFO | app_logger | Successful login for user_id: 6f617641-3ea4-47d6-9c99-37d37de9c344, IP: 127.0.0.1
+2025-10-23 18:17:46,171 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-23 18:18:11,849 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-23 18:18:11,870 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 200 OK
+2025-10-23 18:18:31,774 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-23 18:18:31,820 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 200 OK
+2025-10-23 18:19:18,270 | INFO | app_logger | [REQUEST] POST /manual/backup-users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-23 18:19:20,020 | INFO | app_logger | [RESPONSE] POST /manual/backup-users Status: 200 OK
+2025-10-24 21:15:01,063 | INFO | app_logger | [REQUEST] POST /roles IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-24 21:15:01,189 | INFO | app_logger | [RESPONSE] POST /roles Status: 308 PERMANENT REDIRECT
+2025-10-24 21:15:01,204 | INFO | app_logger | [REQUEST] POST /roles/ IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-24 21:15:01,211 | INFO | app_logger | [RESPONSE] POST /roles/ Status: 401 UNAUTHORIZED
+2025-10-24 21:17:42,894 | INFO | app_logger | [REQUEST] POST /roles IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-24 21:17:42,899 | INFO | app_logger | [RESPONSE] POST /roles Status: 308 PERMANENT REDIRECT
+2025-10-24 21:17:42,926 | INFO | app_logger | [REQUEST] POST /roles/ IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-24 21:17:42,935 | INFO | app_logger | Admin creating role: admin
+2025-10-24 21:17:43,078 | INFO | app_logger | Role created successfully: admin
+2025-10-24 21:17:43,082 | INFO | app_logger | [RESPONSE] POST /roles/ Status: 201 CREATED
+2025-10-24 21:17:59,730 | INFO | app_logger | [REQUEST] POST /roles IP: 127.0.0.1 Body: {'role_name': 'user'}
+2025-10-24 21:17:59,734 | INFO | app_logger | [RESPONSE] POST /roles Status: 308 PERMANENT REDIRECT
+2025-10-24 21:17:59,742 | INFO | app_logger | [REQUEST] POST /roles/ IP: 127.0.0.1 Body: {'role_name': 'user'}
+2025-10-24 21:17:59,750 | INFO | app_logger | Admin creating role: user
+2025-10-24 21:17:59,757 | INFO | app_logger | Role created successfully: user
+2025-10-24 21:17:59,762 | INFO | app_logger | [RESPONSE] POST /roles/ Status: 201 CREATED
+2025-10-24 21:20:41,455 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'chitra@123'}
+2025-10-24 21:20:41,459 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:20:41,481 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'chitra@123'}
+2025-10-24 21:20:41,483 | INFO | app_logger | User creation attempt for email: chitragangadhara2002@gmail.com
+2025-10-24 21:20:41,483 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-24 21:20:41,510 | WARNING | app_logger | User creation failed validation: Password must contain at least one uppercase letter
+2025-10-24 21:20:41,513 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-24 21:20:59,313 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'M.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:20:59,316 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:20:59,333 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'M.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:20:59,335 | INFO | app_logger | User creation attempt for email: chitragangadhara2002@gmail.com
+2025-10-24 21:20:59,336 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-24 21:20:59,337 | WARNING | app_logger | User creation failed validation: Invalid salutation. Allowed: ['Mr.', 'Ms.', 'Mrs.', 'Dr.', 'Prof.']
+2025-10-24 21:20:59,338 | INFO | app_logger | [RESPONSE] POST /users/ Status: 400 BAD REQUEST
+2025-10-24 21:21:06,875 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Mr.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:21:06,884 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:21:06,893 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Mr.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:21:06,903 | INFO | app_logger | User creation attempt for email: chitragangadhara2002@gmail.com
+2025-10-24 21:21:06,904 | INFO | app_logger | Attempting to create user with email: chitragangadhara2002@gmail.com
+2025-10-24 21:21:07,140 | INFO | app_logger | User created successfully: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1, email chitragangadhara2002@gmail.com
+2025-10-24 21:21:07,141 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-24 21:23:01,786 | INFO | app_logger | [REQUEST] POST /users IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshithaam03@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-24 21:23:01,790 | INFO | app_logger | [RESPONSE] POST /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:23:01,800 | INFO | app_logger | [REQUEST] POST /users/ IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshithaam03@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active', 'password': 'Raksha@123'}
+2025-10-24 21:23:01,804 | INFO | app_logger | User creation attempt for email: rakshithaam03@gmail.com
+2025-10-24 21:23:01,805 | INFO | app_logger | Attempting to create user with email: rakshithaam03@gmail.com
+2025-10-24 21:23:02,051 | INFO | app_logger | User created successfully: user_id cece811e-369e-4a0a-8927-b7c648a27565, email rakshithaam03@gmail.com
+2025-10-24 21:23:02,052 | INFO | app_logger | [RESPONSE] POST /users/ Status: 201 CREATED
+2025-10-24 21:23:24,787 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:23:24,797 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 21:23:25,111 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-24 21:23:25,115 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 21:24:04,694 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:24:04,699 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:24:04,717 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:24:04,719 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:24:04,721 | INFO | app_logger | Fetching all users
+2025-10-24 21:24:04,732 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-24 21:34:58,392 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:34:58,400 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:34:58,424 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:34:58,427 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:34:58,438 | INFO | app_logger | Fetching all users
+2025-10-24 21:35:24,931 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:35:24,934 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 21:35:25,189 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-24 21:35:25,201 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 21:36:07,667 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:36:07,674 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:36:07,696 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:36:07,699 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:36:07,699 | INFO | app_logger | Fetching all users
+2025-10-24 21:38:23,905 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:38:23,908 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:38:23,941 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:38:23,945 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:38:23,946 | INFO | app_logger | Fetching all users
+2025-10-24 21:38:23,978 | WARNING | app_logger | Skipping invalid user entry: status
+2025-10-24 21:38:23,978 | WARNING | app_logger | Skipping invalid user entry: message
+2025-10-24 21:38:23,980 | WARNING | app_logger | Skipping invalid user entry: data
+2025-10-24 21:38:23,981 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-24 21:39:19,707 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:39:19,713 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:39:19,724 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:39:19,732 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:39:19,735 | INFO | app_logger | Fetching all users
+2025-10-24 21:39:19,738 | WARNING | app_logger | Skipping invalid user entry: status
+2025-10-24 21:39:19,739 | WARNING | app_logger | Skipping invalid user entry: message
+2025-10-24 21:39:19,740 | WARNING | app_logger | Skipping invalid user entry: data
+2025-10-24 21:39:19,741 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-24 21:39:28,658 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:39:28,660 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:39:28,726 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:44:25,547 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:44:25,551 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:44:25,566 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:44:25,577 | INFO | app_logger | Fetching all users by admin request
+2025-10-24 21:44:25,579 | INFO | app_logger | Fetching all users
+2025-10-24 21:47:56,962 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:47:56,965 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:47:56,994 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 21:47:56,998 | INFO | app_logger | Fetching all users
+2025-10-24 21:47:57,033 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-24 21:49:34,771 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 21:49:34,774 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-24 21:49:35,074 | INFO | app_logger | Successful login for user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1, IP: 127.0.0.1
+2025-10-24 21:49:35,082 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 21:50:06,417 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 21:50:06,419 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 21:50:06,434 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 21:50:06,437 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-24 21:53:53,816 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-05-20', 'email': 'rakshithaam03@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:53:53,820 | WARNING | app_logger | Unauthorized update attempt by chitragangadhara2002@gmail.com
+2025-10-24 21:53:53,821 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 403 FORBIDDEN
+2025-10-24 21:55:01,755 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active', 'password': 'Chitra@123'}
+2025-10-24 21:55:01,762 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 400 BAD REQUEST
+2025-10-24 21:55:26,985 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 21:55:26,988 | INFO | app_logger | Updating user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:55:27,021 | WARNING | app_logger | User tried to update role_id without admin privileges: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:55:27,052 | INFO | app_logger | User updated successfully: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:55:27,058 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-24 21:56:13,968 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 21:56:13,977 | INFO | app_logger | Updating user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:13,982 | WARNING | app_logger | User tried to update role_id without admin privileges: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:13,993 | INFO | app_logger | User updated successfully: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:13,996 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-24 21:56:19,542 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 21:56:19,550 | INFO | app_logger | Updating user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:19,556 | WARNING | app_logger | User tried to update role_id without admin privileges: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:19,566 | INFO | app_logger | User updated successfully: user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 21:56:19,570 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-24 22:00:41,839 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:00:41,850 | WARNING | app_logger | Attempt to update role_id by user_id 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 22:00:41,852 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 400 BAD REQUEST
+2025-10-24 22:07:37,202 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:07:37,207 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 401 UNAUTHORIZED
+2025-10-24 22:08:19,588 | INFO | app_logger | [REQUEST] POST /users/refresh IP: 127.0.0.1 Body: {'refresh_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NjEzMjE5MjUsIm5iZiI6MTc2MTMyMTkyNSwiZXhwIjoxNzYxOTI2NzI1LCJ0eXBlIjoicmVmcmVzaCIsInN1YiI6ImNlY2U4MTFlLTM2OWUtNGEwYS04OTI3LWI3YzY0OGEyNzU2NSJ9.KoAvtgWDSg7J2IKY4jEKgLaEkt3kpnDwpRWRdF7d8dY'}
+2025-10-24 22:08:19,623 | INFO | app_logger | Refresh token issued for user_id: cece811e-369e-4a0a-8927-b7c648a27565
+2025-10-24 22:08:19,632 | INFO | app_logger | [RESPONSE] POST /users/refresh Status: 200 OK
+2025-10-24 22:11:46,509 | INFO | app_logger | [REQUEST] PUT /users/9a2fc153-dda9-492f-9daf-2ce3bdebca7b IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:11:46,516 | INFO | app_logger | Updating user_id: 9a2fc153-dda9-492f-9daf-2ce3bdebca7b
+2025-10-24 22:11:46,521 | WARNING | app_logger | Update failed: user not found 9a2fc153-dda9-492f-9daf-2ce3bdebca7b
+2025-10-24 22:11:46,522 | INFO | app_logger | [RESPONSE] PUT /users/9a2fc153-dda9-492f-9daf-2ce3bdebca7b Status: 404 NOT FOUND
+2025-10-24 22:12:24,852 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:12:24,859 | INFO | app_logger | Updating user_id: cece811e-369e-4a0a-8927-b7c648a27565
+2025-10-24 22:12:24,867 | WARNING | app_logger | User tried to update role_id without admin privileges: user_id cece811e-369e-4a0a-8927-b7c648a27565
+2025-10-24 22:12:26,325 | WARNING | app_logger | Update failed: email chitragangadhara2002@gmail.com already exists for another user
+2025-10-24 22:12:26,391 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 400 BAD REQUEST
+2025-10-24 22:15:39,848 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:15:39,857 | INFO | app_logger | Updating user_id: cece811e-369e-4a0a-8927-b7c648a27565
+2025-10-24 22:15:39,899 | WARNING | app_logger | Update failed: email chitragangadhara2002@gmail.com already exists for another user
+2025-10-24 22:15:39,900 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 400 BAD REQUEST
+2025-10-24 22:16:46,591 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:16:46,653 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 200 OK
+2025-10-24 22:19:48,261 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Chitra', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'chitragangadhara2002@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:19:48,314 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 200 OK
+2025-10-24 22:20:40,367 | INFO | app_logger | [REQUEST] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'first_name': 'Rakshitha', 'middle_name': 'S', 'last_name': 'Patel', 'salutation': 'Ms.', 'gender': 'Female', 'date_of_birth': '1995-12-20', 'email': 'rakshitham03@gmail.com', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'status': 'Active'}
+2025-10-24 22:20:40,391 | INFO | app_logger | [RESPONSE] PUT /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 200 OK
+2025-10-24 22:22:02,569 | INFO | app_logger | [REQUEST] PUT /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:22:02,570 | INFO | app_logger | [RESPONSE] PUT /users/login Status: 400 BAD REQUEST
+2025-10-24 22:22:06,398 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:22:06,407 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-24 22:22:06,665 | INFO | app_logger | Successful login for user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1, IP: 127.0.0.1
+2025-10-24 22:22:06,672 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 22:22:27,208 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:22:27,210 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-24 22:22:27,223 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:22:27,227 | INFO | app_logger | [RESPONSE] GET /users/ Status: 403 FORBIDDEN
+2025-10-24 22:22:54,254 | INFO | app_logger | [REQUEST] GET /users/cece811e-369e-4a0a-8927-b7c648a27565 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:22:54,261 | WARNING | app_logger | Unauthorized access attempt by chitragangadhara2002@gmail.com
+2025-10-24 22:22:54,264 | INFO | app_logger | [RESPONSE] GET /users/cece811e-369e-4a0a-8927-b7c648a27565 Status: 403 FORBIDDEN
+2025-10-24 22:23:28,434 | INFO | app_logger | [REQUEST] GET /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-24 22:23:28,445 | INFO | app_logger | Fetching user by id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1
+2025-10-24 22:23:28,451 | INFO | app_logger | [RESPONSE] GET /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-24 22:24:38,933 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-02', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'id': '5aa05f66-adf9-4259-a261-9252d9bf6ff1', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'role_id': '9a2fc153-dda9-492f-9daf-2ce3bdebca7b', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-24 22:24:38,944 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 403 FORBIDDEN
+2025-10-24 22:24:48,486 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-02', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'id': '5aa05f66-adf9-4259-a261-9252d9bf6ff1', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-24 22:24:48,544 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-24 22:25:02,330 | INFO | app_logger | [REQUEST] PUT /users/manual/deactivate-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-02', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'id': '5aa05f66-adf9-4259-a261-9252d9bf6ff1', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-24 22:25:02,332 | INFO | app_logger | [RESPONSE] PUT /users/manual/deactivate-users Status: 404 NOT FOUND
+2025-10-24 22:25:15,859 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'date_of_birth': '1995-12-02', 'email': 'chitragangadhara2002@gmail.com', 'first_name': 'Chitra', 'gender': 'Female', 'id': '5aa05f66-adf9-4259-a261-9252d9bf6ff1', 'last_name': 'Patel', 'middle_name': 'S', 'phone': '9876543210', 'salutation': 'Ms.', 'status': 'Active'}
+2025-10-24 22:25:15,860 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 403 FORBIDDEN
+2025-10-24 22:26:05,828 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-24 22:26:05,837 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:26:06,059 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:26:06,060 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-24 22:26:15,728 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 22:26:15,730 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:26:16,041 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-24 22:26:16,045 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 22:27:29,539 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-24 22:27:29,548 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-24 22:27:29,551 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-24 22:27:32,619 | ERROR | app_logger | [EMAIL SEND ERROR] (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b6cf4c053absm5621339a12.14 - gsmtp')
+2025-10-24 22:30:55,881 | INFO | app_logger | [REQUEST] POST /users/forgot-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com'}
+2025-10-24 22:30:55,914 | INFO | app_logger | Password reset link sent for email: rakshithaam03@gmail.com
+2025-10-24 22:30:55,916 | INFO | app_logger | [RESPONSE] POST /users/forgot-password Status: 200 OK
+2025-10-24 22:32:04,300 | INFO | app_logger | [REQUEST] POST /users/reset-password IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'token': '4f75eb0b-db6f-43c2-98d6-4896175306d8', 'new_password': 'Raksha@345'}
+2025-10-24 22:32:04,566 | INFO | app_logger | Password reset successfully for user_id: cece811e-369e-4a0a-8927-b7c648a27565
+2025-10-24 22:32:04,567 | INFO | app_logger | [RESPONSE] POST /users/reset-password Status: 200 OK
+2025-10-24 22:32:21,324 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-24 22:32:21,327 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:32:21,663 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-24 22:32:21,670 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 22:32:35,982 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@123'}
+2025-10-24 22:32:35,987 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:32:36,234 | WARNING | app_logger | Failed login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:32:36,235 | INFO | app_logger | [RESPONSE] POST /users/login Status: 401 UNAUTHORIZED
+2025-10-24 22:33:59,814 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-24 22:33:59,815 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 401 UNAUTHORIZED
+2025-10-24 22:34:16,355 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-24 22:34:16,358 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-24 22:34:16,638 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-24 22:34:16,640 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-24 22:34:48,858 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-24 22:34:48,859 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 401 UNAUTHORIZED
+2025-10-24 22:35:29,021 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-24 22:35:29,025 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-24 22:36:06,629 | INFO | app_logger | [REQUEST] POST /files/upload IP: 127.0.0.1 Body: None
+2025-10-24 22:36:06,719 | INFO | app_logger | [RESPONSE] POST /files/upload Status: 200 OK
+2025-10-25 09:49:05,499 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-25 09:49:05,816 | INFO | app_logger | Login attempt for email: rakshithaam03@gmail.com, IP: 127.0.0.1
+2025-10-25 09:49:06,195 | INFO | app_logger | Successful login for user_id: cece811e-369e-4a0a-8927-b7c648a27565, IP: 127.0.0.1
+2025-10-25 09:49:06,200 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-25 09:49:49,270 | INFO | app_logger | [REQUEST] GET /roles IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-25 09:49:49,274 | INFO | app_logger | [RESPONSE] GET /roles Status: 308 PERMANENT REDIRECT
+2025-10-25 09:49:49,283 | INFO | app_logger | [REQUEST] GET /roles/ IP: 127.0.0.1 Body: {'email': 'rakshithaam03@gmail.com', 'password': 'Raksha@345'}
+2025-10-25 09:49:49,287 | INFO | app_logger | Fetching all roles
+2025-10-25 09:49:49,295 | INFO | app_logger | [RESPONSE] GET /roles/ Status: 200 OK
+2025-10-25 09:52:10,233 | INFO | app_logger | [REQUEST] PUT /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 IP: 127.0.0.1 Body: {'role_name': 'user1'}
+2025-10-25 09:52:10,236 | INFO | app_logger | Updating role ID: bb97bffa-667f-4203-8e42-fd35f3b8f8e5
+2025-10-25 09:52:10,249 | ERROR | app_logger | Error updating role bb97bffa-667f-4203-8e42-fd35f3b8f8e5: (pymysql.err.DataError) (1265, "Data truncated for column 'role_name' at row 1")
+[SQL: UPDATE roles SET role_name=%(role_name)s, updated_at=%(updated_at)s WHERE roles.id = %(roles_id)s]
+[parameters: {'role_name': 'user1', 'updated_at': datetime.datetime(2025, 10, 25, 4, 22, 10, 239211), 'roles_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5'}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-10-25 09:52:10,252 | INFO | app_logger | [RESPONSE] PUT /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 Status: 500 INTERNAL SERVER ERROR
+2025-10-25 09:52:25,144 | INFO | app_logger | [REQUEST] PUT /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-25 09:52:25,148 | INFO | app_logger | Updating role ID: bb97bffa-667f-4203-8e42-fd35f3b8f8e5
+2025-10-25 09:52:25,160 | ERROR | app_logger | Error updating role bb97bffa-667f-4203-8e42-fd35f3b8f8e5: (pymysql.err.IntegrityError) (1062, "Duplicate entry 'admin' for key 'roles.role_name'")
+[SQL: UPDATE roles SET role_name=%(role_name)s, updated_at=%(updated_at)s WHERE roles.id = %(roles_id)s]
+[parameters: {'role_name': 'admin', 'updated_at': datetime.datetime(2025, 10, 25, 4, 22, 25, 150377), 'roles_id': 'bb97bffa-667f-4203-8e42-fd35f3b8f8e5'}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-25 09:52:25,162 | INFO | app_logger | [RESPONSE] PUT /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 Status: 500 INTERNAL SERVER ERROR
+2025-10-25 09:52:52,926 | INFO | app_logger | [REQUEST] DELETE /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-25 09:52:52,930 | INFO | app_logger | Deleting role ID: bb97bffa-667f-4203-8e42-fd35f3b8f8e5
+2025-10-25 09:52:52,954 | INFO | app_logger | Role deleted successfully: user
+2025-10-25 09:52:52,956 | INFO | app_logger | [RESPONSE] DELETE /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 Status: 200 OK
+2025-10-25 09:52:58,396 | INFO | app_logger | [REQUEST] GET /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 IP: 127.0.0.1 Body: {'role_name': 'admin'}
+2025-10-25 09:52:58,399 | INFO | app_logger | Fetching role by ID: bb97bffa-667f-4203-8e42-fd35f3b8f8e5
+2025-10-25 09:52:58,403 | INFO | app_logger | [RESPONSE] GET /roles/bb97bffa-667f-4203-8e42-fd35f3b8f8e5 Status: 404 NOT FOUND
+2025-10-25 09:54:44,837 | INFO | app_logger | [REQUEST] POST /roles IP: 127.0.0.1 Body: {'role_name': 'user'}
+2025-10-25 09:54:44,838 | INFO | app_logger | [RESPONSE] POST /roles Status: 308 PERMANENT REDIRECT
+2025-10-25 09:54:44,849 | INFO | app_logger | [REQUEST] POST /roles/ IP: 127.0.0.1 Body: {'role_name': 'user'}
+2025-10-25 09:54:44,853 | INFO | app_logger | Admin creating role: user
+2025-10-25 09:54:44,871 | INFO | app_logger | Role created successfully: user
+2025-10-25 09:54:44,877 | INFO | app_logger | [RESPONSE] POST /roles/ Status: 201 CREATED
+2025-10-25 09:55:41,115 | INFO | app_logger | [REQUEST] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 IP: 127.0.0.1 Body: {'role_id': '2996e5dd-8c11-42be-ba65-1737c07efca9'}
+2025-10-25 09:55:41,134 | INFO | app_logger | [RESPONSE] PUT /users/5aa05f66-adf9-4259-a261-9252d9bf6ff1 Status: 200 OK
+2025-10-25 09:55:56,100 | INFO | app_logger | [REQUEST] GET /users IP: 127.0.0.1 Body: {'role_id': '2996e5dd-8c11-42be-ba65-1737c07efca9'}
+2025-10-25 09:55:56,103 | INFO | app_logger | [RESPONSE] GET /users Status: 308 PERMANENT REDIRECT
+2025-10-25 09:55:56,115 | INFO | app_logger | [REQUEST] GET /users/ IP: 127.0.0.1 Body: {'role_id': '2996e5dd-8c11-42be-ba65-1737c07efca9'}
+2025-10-25 09:55:56,120 | INFO | app_logger | Fetching all users
+2025-10-25 09:55:56,128 | INFO | app_logger | [RESPONSE] GET /users/ Status: 200 OK
+2025-10-25 09:57:10,455 | INFO | app_logger | [REQUEST] POST /users/login IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:57:10,460 | INFO | app_logger | Login attempt for email: chitragangadhara2002@gmail.com, IP: 127.0.0.1
+2025-10-25 09:57:10,704 | INFO | app_logger | Successful login for user_id: 5aa05f66-adf9-4259-a261-9252d9bf6ff1, IP: 127.0.0.1
+2025-10-25 09:57:10,709 | INFO | app_logger | [RESPONSE] POST /users/login Status: 200 OK
+2025-10-25 09:57:47,638 | INFO | app_logger | [REQUEST] GET /roles IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:57:47,641 | INFO | app_logger | [RESPONSE] GET /roles Status: 308 PERMANENT REDIRECT
+2025-10-25 09:57:47,654 | INFO | app_logger | [REQUEST] GET /roles/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:57:47,660 | INFO | app_logger | [RESPONSE] GET /roles/ Status: 403 FORBIDDEN
+2025-10-25 09:57:52,887 | INFO | app_logger | [REQUEST] POST /roles IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:57:52,889 | INFO | app_logger | [RESPONSE] POST /roles Status: 308 PERMANENT REDIRECT
+2025-10-25 09:57:52,899 | INFO | app_logger | [REQUEST] POST /roles/ IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:57:52,903 | INFO | app_logger | Admin creating role: None
+2025-10-25 09:57:52,904 | INFO | app_logger | [RESPONSE] POST /roles/ Status: 400 BAD REQUEST
+2025-10-25 09:58:15,205 | INFO | app_logger | [REQUEST] POST /manual/deactivate-users IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:58:15,208 | INFO | app_logger | [RESPONSE] POST /manual/deactivate-users Status: 403 FORBIDDEN
+2025-10-25 09:58:22,765 | INFO | app_logger | [REQUEST] POST /manual/send-user-reports IP: 127.0.0.1 Body: {'email': 'chitragangadhara2002@gmail.com', 'password': 'Chitra@123'}
+2025-10-25 09:58:22,768 | INFO | app_logger | [RESPONSE] POST /manual/send-user-reports Status: 403 FORBIDDEN
